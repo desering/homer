@@ -94,7 +94,7 @@ services:
       - name: "WhatsApp community"
         subtitle: "Yet another WhatsApp group chat :)"
         icon: "fa-brands fa-whatsapp"
-        url: "https://chat.whatsapp.com/IKoCe4CnZsdClRdutZ8soU"
+        url: "https://chat.whatsapp.com/GmnA82qISXIGrKj16EMT4r"
         tag: "external"
 
   - name: "De Sering community kitchen"
